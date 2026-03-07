@@ -1,0 +1,2 @@
+window.ALL_CRATES = ["anstream","anstyle","anstyle_parse","anstyle_query","anyhow","clap","clap_builder","clap_derive","clap_lex","colorchoice","heck","is_terminal_polyfill","itoa","memchr","proc_macro2","quote","serde","serde_core","serde_derive","serde_json","strsim","syn","todo_cli","unicode_ident","utf8parse","zmij"];
+//{"start":21,"fragment_lengths":[10,10,16,16,9,7,15,14,11,14,7,23,7,9,14,8,8,13,15,13,9,6,11,16,12,7]}
