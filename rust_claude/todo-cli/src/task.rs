@@ -63,3 +63,33 @@ impl TaskList {
         Ok(())
     }
 }
+
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_add_task() {
+        let mut list = TaskList::new();
+        let task = list.add("Test task".to_string());
+        assert_eq!(task.id, 1);
+        assert_eq!(task.description, "Test task");
+        assert!(!task.completed);
+    }
+
+    #[test]
+    fn test_complete_task() {
+        let mut list = TaskList::new();
+        list.add("Test task".to_string());
+        list.complete(1).unwrap();
+        assert!(list.tasks[0].completed);
+    }
+
+    #[test]
+    fn test_complete_nonexistent_task() {
+        let mut list = TaskList::new();
+        let result = list.complete(999);
+        assert!(result.is_err());
+    }
+}
